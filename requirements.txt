@@ -1,0 +1,7 @@
+# DeFi RiskGuard - Assignment 4
+# Every Python library app.py needs, with the exact versions the app
+# was tested with. Streamlit Cloud installs these automatically.
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
